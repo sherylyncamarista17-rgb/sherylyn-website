@@ -1,0 +1,58 @@
+body{
+    background-color: lightblue;
+}
+.picture{
+    width: 280px;
+    height: 200%;
+    border-radius:150px;
+}
+.mydream{
+    width: 500px;
+}
+.text{
+   align-items: center;
+   margin-left: 290px;
+}
+.n{
+font-weight: bold;
+font-size: 40px;
+}
+.programmer{
+    font-weight: bold;
+    font-size: 40px;
+}
+.program{
+    width:300px;
+}
+.journey{
+    width: 400px;
+}
+.img{
+    width: 300px;
+    border-radius: 50%;
+}
+.nav{
+  display: flex;
+  gap: 100px;
+  list-style: none;
+  padding-left:300px;
+  margin: 10px;
+  background-color: aliceblue;ar
+  border-style: double;
+}
+p{
+    font-size: 25px;
+}
+
+
+
+.nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    justify-content: space-between;
+
+}
+.end{
+    font-weight: bold;
+}
